@@ -1,7 +1,7 @@
 {
     "appId":  "signing-gateway",
-    "version":  "1.0.5",
-    "downloadUrl":  "https://github.com/nhlinh2207/signing-gateway-release/releases/download/v1.0.5/SignerGateway.exe",
-    "sha256":  "6df71b6ee3d99331422bea4bb0a180cce9c3290bef382c0063c40a62b628777b",
-    "releaseNotes":  "Cap nhat Signing Gateway 1.0.5"
+    "version":  "1.0.6",
+    "downloadUrl":  "https://github.com/nhlinh2207/signing-gateway-release/releases/download/v1.0.6/SignerGateway.exe",
+    "sha256":  "b86d209d144a20e4e672ba6eb3b0d79a3ab30a7fba597984c931fda03efb6e0c",
+    "releaseNotes":  "Co dinh cong 6688, chuyen nguon cap nhat sang signing-gateway-release, khong kem license trong bo cai"
 }
